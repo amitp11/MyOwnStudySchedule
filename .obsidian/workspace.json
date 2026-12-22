@@ -1,0 +1,243 @@
+{
+  "main": {
+    "id": "9c77e01173123a5f",
+    "type": "split",
+    "children": [
+      {
+        "id": "03e21de957364c54",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ac3d59015e61f17b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2.TimeSlots/Slot0/Nxt.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Nxt"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "68fddac2c9720318",
+    "type": "split",
+    "children": [
+      {
+        "id": "c610296ab3970d32",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cebdcbcedbaaf235",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8ee6e2d38655994f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0fbe1a01da3cf5a6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 274.8333435058594
+  },
+  "right": {
+    "id": "b74a0592e90bae4c",
+    "type": "split",
+    "children": [
+      {
+        "id": "9dcc2740bb1dd70f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f70902ca0447aa47",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Gfgs-Microservices/Lecture-10.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "53730e253af3a447",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Gfgs-Microservices/Lecture-10.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "d7846b29ccad720c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "59856aedecd91449",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "aef796bf0d7620f7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Gfgs-Microservices/Lecture-10.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "mermaid-tools:Open Mermaid Toolbar": false
+    }
+  },
+  "active": "ac3d59015e61f17b",
+  "lastOpenFiles": [
+    "2.TimeSlots/Slot4/Subjects/5.4.2.5.Strategic Management/Stats - Strategic Management.md",
+    "2.TimeSlots/Slot0/Nxt.md",
+    "5.Extra/5.0.News Project FollowUps/Prompt.md",
+    "2.TimeSlots/Slot3/Stats.md",
+    "2.TimeSlots/Slot0/Schedule.md",
+    "2.TimeSlots/Slot0/Slot3.zip",
+    "1.ThinkingTime/Anything.md",
+    "1.ThinkingTime/Important Links.md",
+    "1.ThinkingTime/Schedule.md",
+    "2.TimeSlots/Slot0/pack.md",
+    "2.TimeSlots/Slot0/run-pack.md",
+    "2.TimeSlots/Slot0/run-pack.bat",
+    "2.TimeSlots/Slot0/pack.py",
+    "2.TimeSlots/Slot0/pack.txt",
+    "2.TimeSlots/Slot0/New Text Document.txt",
+    "2.TimeSlots/Slot0",
+    "1.ThinkingTime/Workout Bkup.md",
+    "2.TimeSlots/Slot2/Stats.md",
+    "2.TimeSlots/Slot2/Checkpoints.md",
+    "2.TimeSlots/Slot2/Prompt.md",
+    "2.TimeSlots/Slot4",
+    "2.TimeSlots/Slot2/Slot2/Slot2/Checkpoints.md",
+    "2.TimeSlots/Slot2/Slot2/Slot2/Prompt.md",
+    "2.TimeSlots/Slot2/Slot2/Slot2/Stats.md",
+    "2.TimeSlots/Slot2/Slot2/Slot2",
+    "2.TimeSlots/Slot2/Slot2",
+    "2.TimeSlots/Slot2/Slot2.zip",
+    "2.TimeSlots/Slot1/2.1.0.Test Plan/Stats.md",
+    "2.TimeSlots/Slot1/2.1.6.DP, Heaps & Graphs/6.8.Interview Labs/AQ1. Valid Path.md",
+    "2.TimeSlots/Slot1/2.1.6.DP, Heaps & Graphs/6.8.Interview Labs/Q4. Jump Game 2.md",
+    "2.TimeSlots/Slot1/2.1.6.DP, Heaps & Graphs/6.8.Interview Labs/Q3. Number of islands.md",
+    "2.TimeSlots/Slot1/2.1.6.DP, Heaps & Graphs/6.8.Interview Labs/Q2. Shortest Distance in a Maze.md",
+    "2.TimeSlots/Slot1/2.1.6.DP, Heaps & Graphs/6.8.Interview Labs/Q1. Best Time to Buy and Sell Stocks II.md",
+    "2.TimeSlots/Slot1/2.1.0.Test Plan/Code Plan.md",
+    "2.TimeSlots/Slot1/2.1.0.Test Plan/Pool Index.md",
+    "2.TimeSlots/Slot3/Prompt.md",
+    "3.Microservices/3.1.Springboot-Gfgs/Notebook-Photos/Notebook-Photo-26.jpg",
+    "3.Microservices/3.1.Springboot-Gfgs/Notebook-Photos/Notebook-Photo-27.jpg",
+    "3.Microservices/3.1.Springboot-Gfgs/Notebook-Photos/Notebook-Photo-28.jpg",
+    "3.Microservices/3.1.Springboot-Gfgs/Notebook-Photos/Notebook-Photo-29.jpg",
+    "3.Microservices/3.1.Springboot-Gfgs/Notebook-Photos/Notebook-Photo-30.jpg",
+    "3.Microservices/3.1.Springboot-Gfgs/Notebook-Photos/Notebook-Photo-31.jpg",
+    "3.Microservices/3.1.Springboot-Gfgs/Notebook-Photos/Notebook-Photo-32.jpg",
+    "3.Microservices/3.1.Springboot-Gfgs/Notebook-Photos/Notebook-Photo-33.jpg",
+    "3.Microservices/3.1.Springboot-Gfgs/Notebook-Photos/Notebook-Photo-34.jpg",
+    "3.Microservices/3.1.Springboot-Gfgs/Notebook-Photos/Notebook-Photo-20.jpg",
+    "2.DSA/00-Fundamentals/Maths/Untitled.canvas"
+  ]
+}

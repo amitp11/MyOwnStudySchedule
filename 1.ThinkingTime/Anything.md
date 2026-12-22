@@ -1,0 +1,1 @@
+1 hr 10 mins of linux lecture 4 power user.
