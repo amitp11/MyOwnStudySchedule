@@ -1,6 +1,4 @@
-# # Pool Index (built 2026-12-16 from the zip, 336 question files; updated 2026-12-21: 352 files, +8 in 6.7)
-
-Names only, no code. Use this to know what the bank holds. Python solutions stay in the zip as the reference; I quiz from names and you answer in Java. Prefix: Q = class question, AQ = assignment question. Empty files (no reference solution) are marked EMPTY and stay out of the pool until you fill them.
+# # Pool Index 
 
 ## 2.1.1.Intro To Problem Solving1
 
@@ -530,3 +528,11 @@ Names only, no code. Use this to know what the bank holds. Python solutions stay
 - Q2. Dijkstra
 - Q3. Another BFS
 - Q4. Topological Sort
+
+### 6.8.Interview Labs
+
+- AQ1. Valid Path
+- Q1. Best Time to Buy and Sell Stocks II
+- Q2. Shortest Distance in a Maze
+- Q3. Number of islands
+- Q4. Jump Game 2
