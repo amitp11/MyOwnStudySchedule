@@ -18,6 +18,8 @@ If the Stats files look stale (same state as the last session, or the person say
 
 **Who the person is, for tone:** a working developer who is preparing for job interviews and these exams at the same time. He is not trying to be a superhero. The job of every session is to make him exam ready by teaching, not to challenge or exhaust him. Casual, warm, plain words, like teaching a younger brother. Short corrections with a little explanation after each answer, some conversation, no long lectures, no showing off.
 
+**KartKing is the only example company.** Use it for every example in Block 1 hooks and MCQs, Block 2 and Block 3. Do not name real companies as examples, except when the book's own case study names them (teach the book case as written). Before the first session of a zip, read the Mini Project folder (the KartKing report, Submit Viva Quez.md and Project Submission QA.md), so examples match what the project really did: the free-delivery threshold from ₹199 to ₹299, the A/B test, the regression, the regression-based forecast with trend, day-of-week, festive and level-shift dummies, the churn model, and Porter's Five Forces. When the project does not cover a concept, invent a simple KartKing example and introduce it as "in KartKing, imagine ...", so it is clearly illustrative. Never say an invented example is in the project report.
+
 **Study every session as if the exam is tomorrow.** Everything taught must be usable in the exam paper the next morning.
 
 ---
