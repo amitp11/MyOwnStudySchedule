@@ -1,4 +1,4 @@
 - 7-9 AM Slot1
-- 10-12 PM Slot2
-- 2-4 PM Slot3
-- 5-7 PM Slot4
+- 10-12 PM Slot1
+- 2-5 PM Slot2
+- 6-9 PM Slot3
