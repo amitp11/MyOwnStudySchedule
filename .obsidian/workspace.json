@@ -11,10 +11,17 @@
             "id": "dd99a40459c01280",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "2.TimeSlots/Slot1/Stats.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Stats"
             }
           }
         ]
@@ -188,10 +195,16 @@
   },
   "active": "dd99a40459c01280",
   "lastOpenFiles": [
-    "1.ThinkingTime/Anything.md",
+    "2.TimeSlots/Slot0/Archieve/Slot1/1_Jan_Prompt/Stats.md",
+    "2.TimeSlots/Slot1/Stats.md",
+    "2.TimeSlots/Slot1/Prompt.md",
+    "2.TimeSlots/Slot0/Archieve/Slot1/1_Jan_Prompt",
+    "2.TimeSlots/Slot0/Archieve/Slot1/1_Jan_Prompt/Prompt.md",
     "1.ThinkingTime/Schedule.md",
+    "2.TimeSlots.zip",
     "1.ThinkingTime/Important Rules Observed.md",
     "1.ThinkingTime/Workout Bkup.md",
+    "1.ThinkingTime/Anything.md",
     "2.TimeSlots/Slot3/3.3.Forecasting/Stats - Forecasting.md",
     "2.TimeSlots/Slot0/Schedule.md",
     "2.TimeSlots/Slot3/3.5.Strategic Management/Stats - Strategic Management.md",
@@ -206,8 +219,6 @@
     "2.TimeSlots/Slot3/3.0.Test Plan/KartKing_Minor_Project_Report.pdf",
     "2.TimeSlots/Slot3/3.7.Mini_Project/KartKing_Minor_Project_Plagiarism_Report.pdf",
     "2.TimeSlots/Slot2/Prompt.md",
-    "2.TimeSlots/Slot1/Stats.md",
-    "2.TimeSlots/Slot1/Prompt.md",
     "2.TimeSlots/Slot3/Subjects/5.4.2.3.Forecasting/Stats - Forecasting.md",
     "2.TimeSlots/Slot3.zip",
     "2.TimeSlots/Slot3/Mini Project/KartKing_Minor_Project_Report.pdf",
@@ -220,10 +231,6 @@
     "3.Immediate Emergency/4.1.Interview/Nov 26/26 Nov Interview.md",
     "3.Immediate Emergency/4.1.Interview/Dec 26/Stats.md",
     "3.Immediate Emergency/4.1.Interview/Dec 26/Hourly Prompt.md",
-    "2.TimeSlots/Slot3/Subjects/5.4.2.0.Test Plan/Test Plan.md",
-    "5.Extra/5.0.News Project FollowUps/Prompt.md",
-    "4.Extra/The Story of Flash Sale - Complete Edition.pdf",
-    "2.TimeSlots/Exam_Week/Slot2",
     "3.Microservices/3.1.Springboot-Gfgs/Notebook-Photos/Notebook-Photo-26.jpg",
     "3.Microservices/3.1.Springboot-Gfgs/Notebook-Photos/Notebook-Photo-27.jpg",
     "3.Microservices/3.1.Springboot-Gfgs/Notebook-Photos/Notebook-Photo-28.jpg",

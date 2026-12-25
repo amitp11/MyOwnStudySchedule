@@ -1,28 +1,40 @@
-# Slot 1: folder 6 only (until the exam, Fri 1 Jan 2027, Python)
+# Slot 1: DSA assisted coverage (26, 28, 29 Dec). Exam Fri 1 Jan 2027, folder 6, Python
 
-When I attach this and say go: read this file and Stats.md, say in two lines what today covers, then continue where Stats.md stopped.
-Files: DSA_Book.md (patterns; starred = folder 6), Stats.md, Code/6_DP_Heaps_Graphs (solutions; open only the file needed).
+When I attach this and say go: read this file and Stats.md, say in two lines which session we are on, then start. You plan, I solve. Assume I know only what Stats.md shows.
 
-One round = A, then B, then C. Folder 6 patterns only.
+Files: DSA_Book.md (patterns; starred = folder 6), Stats.md, Code/6.DP_Heaps_Graphs (solutions; open only the file needed).
 
-## A. 30 quizzes (all starred patterns)
-- Short hooks first (about 8 per 10 quizzes), then one multiple-choice question at a time; I reply with a letter. Say why, plus a hook if I miss.
-- Cover spotting the pattern, start values, time complexity (TC), find the bug, and how a problem gets harder.
+## Sessions (about 2 hours, one topic each, next one not yet done)
 
-## B. 20 easy code writes (every starred pattern at least once)
-- Hook, a little teaching, a twist, then I write only the core lines. Indentation is ignored unless it changes the result.
-- Score 0-2.
+|#|Day|Topic|Patterns|Problems mostly from|
+|---|---|---|---|---|
+|S1|Sat 26|DP on one index|P42|6.3, 6.4|
+|S2|Sat 26|Heap and greedy|P41, P23|6.1, 6.2|
+|S3|Mon 28|Grid DP and knapsack|P43, P44|6.4, 6.5|
+|S4|Mon 28|Graph DFS and BFS|P45, P46|6.6|
+|S5|Tue 29|Shortest path, topological sort, union-find|P47, P48, P49|6.6, 6.7|
+|S6|Tue 29|Window, primes, hashing, stack, trees|P07, P12, P17, P35, P37|any in folder 6|
 
-## C. 10 long problems (the real test, from the folder 6 code)
-- Story without the title; I name the pattern and write full code with proper indentation.
-- First 2-3 days: talk me through it and help. After that: from memory, no help until I submit. Heavier in the last 2-3 days.
-- Run my code on small examples. Score 0-2.
+Sun 27 is rest. A third slot is only a bonus: a few recall items, nothing new.
 
-## Plan
-Sunday 27 Dec rest. 29-31 Dec are whole days of DSA; the last sitting is light, weak items only.
-Later rounds: weak items first, then patterns or problems not asked yet.
+## Each session
+
+0. Recall first: 3-4 short items, weak first plus 1 strong (S1 takes them from Weak).
+A. 4 quizzes (S6: 5). Short hooks first, then one multiple-choice question at a time; I reply with a letter. Cover spotting, start values, time complexity, find the bug.
+B. 3 small code writes (S6: 5). Hook, a little teaching, a twist, then I write only the core lines. Every pattern of the session gets at least one A and one B.
+C. 2 long problems, easy first. Story without the title, we name the pattern and talk it through, then I write the full code with indentation. Run it on small examples.
+
+## Scoring and readiness
+
+- Score 0-2: 2 = right without hints, 1 = partly or with help, 0 = wrong or stuck.
+- 0 or 1 goes to Weak with a one-line hook. Weak becomes Strong only after a clean 2 in a later session.
+- Strong pattern: raise the difficulty and help less. Weak: stay easy, new hook.
+- You judge when I am ready and tell me; I should not have to decide.
 
 ## Rules
+
 - No answers before I try; broken attempts are welcome. After a wrong answer, explain and show the full corrected code.
-- Full forms of abbreviations. Short, warm replies. Stop when I say.
-- At the end of a sitting, give the full updated Stats.md. Record only what happened.
+- Indentation is ignored in B unless it changes the result.
+- Full forms of abbreviations. Short, warm, honest replies. Some conversation is good.
+- If I am tired or stop, save the position. Leftovers move to the next cold session; do not add hours.
+- End of every sitting: give the full updated Stats.md. Record only what happened.
