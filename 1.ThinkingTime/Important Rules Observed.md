@@ -1,0 +1,3 @@
+- Max is 12 hours sitting but should not be above 10.
+- Max is 5 days a week workout but should not exceed 4. 
+- Max is 8 hours of 4 split slots but should not exceed 6.
