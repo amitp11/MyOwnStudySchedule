@@ -1,6 +1,6 @@
 # Slot 1 Stats: folder 6
 
-Reached: Section A, 11 of 50 answered (8 correct). Next: Q12 (grid DP, smallest path sum), asked on 28 Dec but not answered. The tables below are history and the weak list.
+Reached: Section A, 11 of 30 (cap lowered from 50 on 28 Dec; 8 correct). Section B, 1 of 20; B2 (connect ropes, heap) asked, not answered. Next in A: Q12 (grid DP, smallest path sum), asked on 28 Dec but not answered. The tables below are history and the weak list.
 
 ## Section A, book round (28 Dec)
 
@@ -17,6 +17,15 @@ Reached: Section A, 11 of 50 answered (8 correct). Next: Q12 (grid DP, smallest 
 |9|P17|Frequency dictionary|2|
 |10|P41|Heap: negate for largest|2|
 |11|P34|Stack: bracket order|2|
+
+## Section B (28 Dec)
+
+|Q|Topic|Score|Note|
+|---|---|---|---|
+|1|BFS fewest roads on a dictionary graph|1|right idea; loop g[u], not the place number|
+|cousin|Dijkstra with heapq (seen, then typed roughly)|not scored|heappop(h); for v, w in g[u]|
+
+Tomorrow: rewrite BFS and Dijkstra blind.
 
 ## Next plan (his proposal, 28 Dec)
 
@@ -89,6 +98,8 @@ Rule: everything discussed in a sitting, side points included, becomes a quiz it
 
 ## Weak (teach or ask these early; add a one-line hook to new ones)
 
+- BFS write (1, 28 Dec): pop, neighbours, new?, mark, append
+- Graph dictionary: key = where you stand, value = places one road away
 - BFS counts roads, not places (0, 28 Dec): a ripple; count the rings, not the dots
 - Tree height (0, 28 Dec): me (1) plus my taller child
 - Prefix range (0, 28 Dec): right end steps one ahead, left end stays put
@@ -142,3 +153,4 @@ On 1 Jan: copy the Weak items into the archived DSA stats.
 - 26 Dec, sitting 2: A1 to A6 repeated, then 15 new items (A14 to A28), one easy quiz on each remaining starred topic. A7 was asked but not answered.
 - 26 Dec: started the 50-question book round; Q1 (find the error, running maximum) correct, Q2 (prefix sums) not answered. Stopped to start fresh.
 - 28 Dec: Section A book round, 8 of 11 correct. Stopped by choice to avoid burnout.
+- 28 Dec, later: Section B started (B1 done, B2 asked). Stopped by choice.
