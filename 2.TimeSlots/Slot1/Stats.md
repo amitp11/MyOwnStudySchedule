@@ -1,21 +1,73 @@
 # Slot 1 Stats: folder 6
 
-Resume: S1 (DP on one index), recall done on 25 Dec; next is Section A, quiz 1 of 4. Start with a quick cold recheck of stairs, min squares, coin change. From 30 Dec (cold test with the exam-week prompt): do not restart at A question 1; go to long problems, Weak first, then patterns not yet Strong.
+Reached: Section A, 11 of 50 answered (8 correct). Next: Q12 (grid DP, smallest path sum), asked on 28 Dec but not answered. The tables below are history and the weak list.
 
-|Round|A (of 30)|B (of 20)|C (of 10)|
+## Section A, book round (28 Dec)
+
+|Q|Pattern|Topic|Score|
 |---|---|---|---|
-|1|0|0|0|
+|1|P02|Prefix sum: pre[r+1] - pre[l]|0|
+|2|P05|Kadane starts from a real element|2|
+|3|P42|Rob: skip or take line|2|
+|4|P37|Tree height counts nodes, not edges|0|
+|5|P35|Monotonic stack: next greater|2|
+|6|P07|Variable window|2|
+|7|P44|Coin change: start at infinity|2|
+|8|P46|BFS: count roads, not places|0|
+|9|P17|Frequency dictionary|2|
+|10|P41|Heap: negate for largest|2|
+|11|P34|Stack: bracket order|2|
 
-## Sessions
+## Next plan (his proposal, 28 Dec)
 
-|#|Topic|A|B|C|Done on|
-|---|---|---|---|---|---|
-|S1|DP on one index|0/4|0/3|0/2||
-|S2|Heap and greedy|0/4|0/3|0/2||
-|S3|Grid DP and knapsack|0/4|0/3|0/2||
-|S4|Graph DFS and BFS|0/4|0/3|0/2||
-|S5|Shortest path, topological sort, union-find|0/4|0/3|0/2||
-|S6|Window, primes, hashing, stack, trees|0/5|0/5|0/2||
+- Today after an hour's break: Section B, small writes from all folders, as far as capacity allows.
+- Slot 3: folder 6 only, easy and easy-medium.
+- Tue 29 Dec: same pattern, one or two more in each section.
+
+|Section|Items in it|Cap|
+|---|---|---|
+|A|28|30|
+|B|0|20|
+|C|0|10|
+
+## In the exam part (ask as fresh variations, multiple choice, light on calculation)
+
+|#|Item|Last score (26 Dec, latest)|
+|---|---|---|
+|A1|Stairs: add the earlier boxes|2|
+|A2|Min squares: jump back by j*j|1|
+|A3|Coin change: try each coin, dp[i-c]|0|
+|A4|Rob: skip or take line|1|
+|A5|Rob: dp[1] is max of first two|2|
+|A6|Rob: time complexity O(n)|2|
+|A7|Rob: find the dp[i-1] bug|2|
+|A8|Two rows: house[i] = max of the column|1|
+|A9|Rob: write-the-line, as find the error (weak)|0|
+|A10|Rob: one house only, dp[1] does not exist (shown, not asked)|not asked|
+|A11|Stairs with jumps 1 and 3: order matters, ways[4] = ways[3] + ways[1]|1|
+|A12|DP fill order: dp[0] is given, smaller boxes are filled first|not asked|
+|A13|Max by hand starts at 0 for positive numbers; Python max() needs no start|not asked|
+|A14|Heap: smallest comes out first|2|
+|A15|Greedy: meeting that ends earliest|2|
+|A16|Grid DP: min of above and left, plus cell|2|
+|A17|Knapsack: skip or take, using room|1|
+|A18|Graph DFS: count groups|2|
+|A19|BFS: fewest roads, count edges not places|1|
+|A20|Dijkstra: cheapest route, not fewest roads|2|
+|A21|Topological sort: allowed order|2|
+|A22|Union-find: groups after joins|2|
+|A23|Sliding window: add incoming, drop outgoing|2|
+|A24|Stack: matching brackets|2|
+|A25|Monotonic stack: next greater (weak)|0|
+|A26|Hashing: count with a dictionary|2|
+|A27|Primes: check up to square root|2|
+|A28|Tree height: 1 + taller child (weak)|0|
+
+Rule: everything discussed in a sitting, side points included, becomes a quiz item next sitting (A until 30, then B, then C).
+
+## Teaching sessions done
+
+- S1 (in progress): quizzes 4/4, small writes 1/3, long problems 0/2
 
 ## Patterns to cover (mark A, B, C with scores)
 
@@ -35,8 +87,12 @@ Resume: S1 (DP on one index), recall done on 25 Dec; next is Section A, quiz 1 o
 - ⭐ P48 · Topological sort (2 problems)
 - ⭐ P49 · MST and union-find (4 problems)
 
-## Weak (ask first; add a one-line hook to new ones)
+## Weak (teach or ask these early; add a one-line hook to new ones)
 
+- BFS counts roads, not places (0, 28 Dec): a ripple; count the rings, not the dots
+- Tree height (0, 28 Dec): me (1) plus my taller child
+- Prefix range (0, 28 Dec): right end steps one ahead, left end stays put
+- Rob line (0, 26 Dec): dp[i] = max(dp[i-1], dp[i-2] + house[i])
 - Stairs 1/2/3 (1/2, 25 Dec): jump sizes go in an inner loop; ways[i] += ways[i-jump]; ways[0] = 1
 - Min squares (1/2, 25 Dec): [0]*(n+1); fewest means min(..., back + 1)
 - Coin change (1/2, 25 Dec): fill with inf, dp[0] = 0, still inf means return -1
@@ -54,7 +110,9 @@ Resume: S1 (DP on one index), recall done on 25 Dec; next is Section A, quiz 1 o
 
 ## Strong (clean 2 in a later session)
 
-- none yet
+- Frequency dictionary (26 and 28 Dec)
+- Heap basics (26 and 28 Dec)
+- Bracket matching with a stack (26 and 28 Dec)
 
 ## Problems asked in C (name, score, date)
 
@@ -80,3 +138,7 @@ On 1 Jan: copy the Weak items into the archived DSA stats.
 ## Log
 
 - 25 Dec: trial, S1 recall only (stairs 1, min squares 1, coin change 1). Stopped by choice.
+- 26 Dec, sitting 1: Section A 3 of 3 with help; S1 quizzes 4 of 4; small write 1 of 3 (column max with help, last line missed). Stopped, tired.
+- 26 Dec, sitting 2: A1 to A6 repeated, then 15 new items (A14 to A28), one easy quiz on each remaining starred topic. A7 was asked but not answered.
+- 26 Dec: started the 50-question book round; Q1 (find the error, running maximum) correct, Q2 (prefix sums) not answered. Stopped to start fresh.
+- 28 Dec: Section A book round, 8 of 11 correct. Stopped by choice to avoid burnout.
