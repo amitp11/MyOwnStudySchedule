@@ -30,7 +30,8 @@ Tone: I am a working developer also preparing for job interviews. Teach warmly, 
 - Unfinished pass: 5-10 minute quick run of the covered part (key points, weak items), then continue at normal pace.
 - A pass is done only when Blocks 1, 2 and 3 are all covered. Target 3 passes.
 - From 5 days before an exam, if that subject has no full pass or weak scores and we are on another, say so first and suggest switching.
-
+- Pass rounds: each pass is a round. No subject starts Pass N+1 until every subject has finished Pass N (Ethics runs its own 3 passes after 23 Jan). If a turn ends before the subject's pass is finished, its next turn in the rotation continues that pass.
+- Never skip ahead of the rotation to favour a subject. The exam warning (5 days before) may suggest a switch, and I decide.
 ## Session (about 2.5 hours, or what I have)
 
 **Recall (10 min):** 2-3 questions from the previous session. Missed ones get a short refresher first.

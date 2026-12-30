@@ -11,10 +11,17 @@
             "id": "324116c7aa6a455e",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "2.TimeSlots/Slot3/Stats.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Stats"
             }
           }
         ]
@@ -186,8 +193,10 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "cebdcbcedbaaf235",
+  "active": "324116c7aa6a455e",
   "lastOpenFiles": [
+    "2.TimeSlots/Slot3/Subjects/Analyzing and Visualizing Data with Power BI F_compressed.pdf",
+    "2.TimeSlots/Slot3/Prompt.md",
     "2.TimeSlots/Slot2/Prompt.md",
     "2.TimeSlots/Slot2/Parked.md",
     "2.TimeSlots/Slot2/Checkpoints_C.md",
@@ -217,13 +226,11 @@
     "2.TimeSlots/Slot0/Schedule.md",
     "2.TimeSlots/Slot1/DSA_Book.md",
     "2.TimeSlots/Slot3/Stats.md",
-    "2.TimeSlots/Slot3/Prompt.md",
     "Pasted image 20261228152945.png",
     "2.TimeSlots/Slot1/Code/1.Intro_To_Problem_Solving1/1.3.Prefix_Sum_Day1.md",
     "2.TimeSlots/Slot1/Code/1.Intro_To_Problem_Solving1/1.1.Time_Complexity.md",
     "2.TimeSlots/Slot1/Exp",
     "2.TimeSlots/Slot3/Subjects/Forecasting Techniques F_compressed.pdf",
-    "2.TimeSlots/Slot3/Subjects/Analyzing and Visualizing Data with Power BI F_compressed.pdf",
     "3.Microservices/3.1.Springboot-Gfgs/Notebook-Photos/Notebook-Photo-26.jpg",
     "3.Microservices/3.1.Springboot-Gfgs/Notebook-Photos/Notebook-Photo-27.jpg",
     "3.Microservices/3.1.Springboot-Gfgs/Notebook-Photos/Notebook-Photo-28.jpg",
