@@ -1,72 +1,30 @@
-# Slot 3 Checkpoints (AWS first; Azure equivalent in one line only)
+# Checkpoints C: cloud and config (hands-on)
 
-This is a pool, not a fixed menu. Each question slot in Prompt.md (Q1-Q14) picks from its own part of this pool, and Q4 and Q14 can pick from any hands-on section. If a topic that fits is not listed, add a new ID at the end of the right section during the session and give me the new line in the end-of-session Stats lines.
+## Config (21)
 
-IDs are used in Stats.md. Pass 1 and Pass 2 take CORE IDs first (see the CORE list at the end). Extended IDs come in late Pass 2 and Pass 3.
+- OS-G1 ThreadPoolTaskExecutor and @Async
+- OS-G2 @Scheduled and scheduler pool
+- OS-G3 Graceful shutdown
+- DB-G1 Datasource, JPA and Hikari
+- DB-G2 Multiple databases in one Spring Boot app
+- DB-G3 Redis
+- DB-G4 Flyway
+- NET-G1 Client timeouts and connection pool
+- NET-G2 Resilience4j
+- NET-G3 Server threads, compression, shutdown
+- AUTH-G1 CORS
+- AUTH-G2 JWT / OAuth2 resource server
+- AUTH-G3 Profiles and secrets
+- MQ-G1 Kafka producer
+- MQ-G2 Kafka consumer
+- MQ-G3 RabbitMQ
+- MQ-G4 Error handler and DLT
+- CORE-G1 @ConfigurationProperties and profiles
+- CORE-G2 Logging
+- CORE-G3 Actuator
+- SEC-J7 Config: server.ssl properties and a RestClient with a custom truststore
 
-## Who needs what (so nothing is missing)
-
-- Cloud engineer: C, N, SEC, W, R, O, DB
-- DevOps and SRE: L, B, A, P, D, T, S, G, O, R, SEC
-- Java backend developer on AWS: J, DB, H, LLD modules, W
-- HLD and LLD interviews: H, W, LLD modules, C, R
-
-## H: HLD concepts (always cloud-neutral first)
-
-- H1 Requirements and capacity estimate (QPS maths, daily active users)
-- H2 Components and request flow
-- H3 API and data model at high level
-- H4 Caching, sharding, replication
-- H5 Sync vs async, events
-- H6 Consistency and availability trade-offs
-- H7 Failures and bottlenecks
-
-## C: AWS services (Azure equivalent in brackets, for the one-line correction)
-
-- C1 EC2 and Auto Scaling (VMs, VM Scale Sets)
-- C2 Lambda, ECS/Fargate, EKS (Functions, Container Apps, AKS)
-- C3 RDS and Aurora (Azure SQL, Azure Database for PostgreSQL/MySQL)
-- C4 DynamoDB (Cosmos DB)
-- C5 ElastiCache for Redis (Azure Cache for Redis)
-- C6 S3, EBS, EFS (Blob, Managed Disks, Files)
-- C7 VPC, subnets, NAT, security groups, NACL (VNet, NSG, NAT Gateway)
-- C8 ALB, NLB, Route 53, CloudFront (Application Gateway, Load Balancer, DNS, Front Door)
-- C9 API Gateway and PrivateLink (API Management, Private Link)
-- C10 SQS, SNS, EventBridge (Service Bus, Event Grid)
-- C11 MSK and Kinesis (Event Hubs)
-- C12 Step Functions (Logic Apps, Durable Functions)
-- C13 IAM roles and policies (Entra ID, RBAC, managed identity)
-- C14 Cognito (Entra External ID)
-- C15 Secrets Manager, Parameter Store, KMS (Key Vault, App Configuration)
-- C16 WAF and Shield (Azure WAF, DDoS Protection)
-- C17 CloudWatch, CloudTrail, X-Ray (Monitor, Log Analytics, Application Insights)
-- C18 Multi-AZ, multi-region, backup, disaster recovery (Availability Zones, paired regions, Site Recovery)
-- C19 Cost control: budgets, Cost Explorer, right-sizing (Cost Management)
-- C20 OpenSearch Service for search and geo queries (Azure AI Search)
-- C21 Geo options: Redis GEO, DynamoDB geohash keys, OpenSearch geo, Amazon Location Service (Cosmos geospatial, Azure Maps)
-
-## DB: Data on AWS
-
-- DB1 RDS Multi-AZ vs read replicas, failover
-- DB2 Aurora in one line, RDS Proxy
-- DB3 DynamoDB: partition key design, GSI, hot partitions, capacity modes
-- DB4 DynamoDB Streams, TTL, conditional writes
-- DB5 S3 storage classes, lifecycle, presigned URLs
-- DB6 Caching patterns on ElastiCache: cache-aside, TTL, invalidation
-- DB7 Analytics in one line each: Athena, Glue, Firehose
-- DB8 Change data capture: DMS, streams, outbox
-
-## N: Networking and edge
-
-- N1 DNS and Route 53 routing policies
-- N2 TLS and certificates (ACM): end-to-end vs terminated at the load balancer
-- N3 VPC design: public and private subnets, NAT, endpoints, CIDR maths
-- N4 L4 vs L7 load balancing on AWS (NLB vs ALB), health checks, sticky sessions
-- N5 CDN and caching headers
-- N6 VPN, Direct Connect, Transit Gateway in one line
-- N7 PrivateLink and VPC endpoints
-
-## L and B: Linux and shell (teach with a tiny example first)
+## Linux and bash (13)
 
 - L1 Files, permissions, ownership: ls -l, chmod, chown
 - L2 Processes and signals: ps, top, kill, SIGTERM vs kill -9
@@ -82,19 +40,7 @@ IDs are used in Stats.md. Pass 1 and Pass 2 take CORE IDs first (see the CORE li
 - B2 Safe scripts: set -e, quoting, functions
 - B3 A small deploy or health-check script
 
-## A: Ansible
-
-- A1 What Ansible is: agentless, inventory, ad-hoc command
-- A2 Playbook shape: hosts, become, tasks, modules
-- A3 Idempotency: why running twice is safe
-- A4 Common modules: package, copy, template, service, file
-- A5 Variables, handlers, conditionals
-- A6 Roles
-- A7 Deploy a Spring Boot jar with Ansible (copy, systemd unit, restart)
-- A8 ansible-vault for secrets
-- A9 Ansible vs Terraform: configuration vs provisioning
-
-## P: CI/CD
+## Pipelines (15)
 
 - P1 Pipeline stages: build, test, scan, package, push, deploy
 - P2 GitHub Actions YAML: on, jobs, steps, runs-on, uses
@@ -107,16 +53,12 @@ IDs are used in Stats.md. Pass 1 and Pass 2 take CORE IDs first (see the CORE li
 - P9 Rolling, blue-green, canary, rollback
 - P10 Database migration in the pipeline (Flyway)
 - P11 Quality gates and image scanning
+- P-J1 Jenkinsfile: declarative pipeline, agent, stages, steps
+- P-J2 Jenkins: Maven build and test stages, post actions, reports
+- P-J3 Jenkins: credentials and environment variables
+- P-J4 Jenkins: Docker build, push and deploy stage with approval
 
-## G: Git, release and environments
-
-- G1 Git workflow: trunk-based vs gitflow, PR checks
-- G2 Versioning and artifacts: semantic versions, ECR tags, CodeArtifact
-- G3 Feature flags and dark launches
-- G4 GitOps in one line (Argo CD, Flux)
-- G5 Environments: dev, stage, prod; config per environment; promotion
-
-## D: Containers and Kubernetes
+## Containers and Kubernetes (12)
 
 - D1 Dockerfile and image size (multi-stage)
 - D2 JVM in containers: heap settings, memory limits
@@ -131,7 +73,7 @@ IDs are used in Stats.md. Pass 1 and Pass 2 take CORE IDs first (see the CORE li
 - D11 Helm basics
 - D12 Ingress controllers and the AWS Load Balancer Controller
 
-## T and S: Infrastructure as code, CLI, IAM
+## Infrastructure as code, CLI, IAM (8)
 
 - T1 Terraform basics: provider, resource, plan, apply
 - T2 Variables, outputs, modules
@@ -142,73 +84,7 @@ IDs are used in Stats.md. Pass 1 and Pass 2 take CORE IDs first (see the CORE li
 - S3 Roles, assume-role, least privilege
 - S4 Security group vs NACL (typed rules)
 
-## O: Observability
-
-- O1 Three pillars: logs, metrics, traces
-- O2 CloudWatch: logs, metrics, alarms, dashboards
-- O3 Structured logging and correlation IDs (MDC in Spring)
-- O4 Tracing: X-Ray and OpenTelemetry
-- O5 Prometheus and Grafana basics (managed versions on AWS)
-- O6 Spring Boot Actuator and Micrometer metrics
-- O7 Alert design: symptoms vs causes, alert fatigue, on-call
-- O8 Log search: CloudWatch Logs Insights, OpenSearch
-
-## R: Reliability and SRE
-
-- R1 SLI, SLO, SLA and error budget
-- R2 Golden signals: latency, traffic, errors, saturation
-- R3 Incident response, runbooks, blameless postmortem
-- R4 Load testing and capacity planning (k6, JMeter, Gatling)
-- R5 Timeouts, retries, backoff, circuit breaker, bulkhead on AWS
-- R6 Backups, restore tests, RTO and RPO
-- R7 DR patterns: backup-restore, pilot light, warm standby, active-active
-- R8 Chaos testing and game days (AWS Fault Injection Service)
-- R9 Autoscaling policies: target tracking, step, scheduled; scaling lag
-- R10 Toil and automation
-
-## SEC: Security on AWS
-
-- SEC1 Shared responsibility model
-- SEC2 Encryption at rest and in transit (KMS, TLS)
-- SEC3 Secrets rotation, no secrets in code or images
-- SEC4 Audit and detection: CloudTrail, GuardDuty, Security Hub, Inspector
-- SEC5 Least privilege, permission boundaries, SCPs, IAM Identity Center
-- SEC6 Secure pipeline: SAST, dependency scan, secret scan, image signing
-- SEC7 WAF and common web attacks (OWASP) at the edge
-
-## J: Java and Spring on AWS
-
-- J1 Spring Boot on ECS, EKS or EC2: config and profiles
-- J2 AWS SDK for Java v2: S3, SQS, DynamoDB clients
-- J3 Spring Cloud AWS: SQS listener, S3, parameter store
-- J4 Lambda with Java: cold starts, SnapStart, package size
-- J5 Connection pools and RDS Proxy: Hikari size vs database max connections
-- J6 Graceful shutdown and health checks behind a load balancer
-- J7 Testing with Testcontainers and LocalStack
-- J8 Config and secrets in Spring: Secrets Manager, Parameter Store
-- J9 JVM tuning in containers and GC choice
-
-## W: Architecture
-
-- W1 Well-Architected six pillars
-- W2 12-factor app
-- W3 Monolith vs microservices trade-offs
-- W4 Event-driven patterns: outbox, saga, idempotency, DLQ (SQS, SNS, Kinesis)
-- W5 Multi-tenancy and multi-region
-- W6 Cost as a design constraint: tagging, right-sizing, Savings Plans in one line
-
-## LLD modules by app (Q6 tables, Q10 Java interfaces)
-
-- Uber: driver matching; trip state machine; fare pricing
-- Flipkart: cart and order; inventory reservation; coupons
-- Netflix: playback session; watch history; recommendations feed
-- Stripe: payment and idempotency; ledger; webhook delivery
-- WhatsApp: message delivery and receipts; group chat; presence
-- Instagram: post upload; news feed; likes and counters
-
-If an app has little LLD, take the nearest module. Question types: table design (Q6) and interfaces with method signatures (Q10).
-
-## CORE list (Pass 1 and Pass 2 first)
+## Priority list from the old pool (ask these first) 
 
 H1-H7; C1-C10, C13, C15, C17, C18, C21; DB1, DB3, DB5, DB6; N1-N3; L1-L7; B1; A1-A4; P1-P6, P8, P9; G1, G5; D1-D5, D8; T1; S1-S3; O1-O3; R1, R2, R3, R5; SEC1-SEC3; J1, J2, J5, J6; W1, W4.
 

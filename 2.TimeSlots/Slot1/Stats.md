@@ -1,6 +1,112 @@
 # Slot 1 Stats: folder 6
 
-Reached: Section A, 11 of 30 (cap lowered from 50 on 28 Dec; 8 correct). Section B, 1 of 20; B2 (connect ropes, heap) asked, not answered. Next in A: Q12 (grid DP, smallest path sum), asked on 28 Dec but not answered. The tables below are history and the weak list.
+Reached: 30 Dec Section A done (22 of 30). Section B reached B11. Next: A (30, all folder 6 while C is 0), then B from B1. C, 0 of 10. The tables below are history and the weak list.
+
+## Plan
+
+- Section A: 30 every day in one sitting. 30 Dec keeps the old mix (21 from folder 6, 9 from the rest).
+- A mix by C problems done: 0 = all folder 6; 1 to 4 = half folder 6, half other; 5 or more = fully mixed. After all 10 C, B = fully mixed with its level moving by score like A; C stays folder 6 and gets harder.
+- Section B: from B1 (stairs), in order, up to 20 writes if stamina allows. Folder mix as below.
+
+## Section A level
+
+Current: easy-medium (first change possible after the 31 Dec set).
+
+|Date|Right of 30|Level of that set|Next level|
+|---|---|---|---|
+|30 Dec|22 (old mix)|easy-medium|easy-medium|
+
+## Section A (30 Dec): 22 clean, 1 with help, 7 missed
+
+|Q|Topic|Score|
+|---|---|---|
+|1|Connect ropes|2|
+|2|Prefix sum|2|
+|3|0-1 knapsack loop|2|
+|4|Tree height|2|
+|5|Union-find|1|
+|6|Anti-diagonal|2|
+|7|Stairs jumps 1 and 3|0|
+|8|Min squares|2|
+|9|BFS distance|2|
+|10|Next greater|2|
+|11|Grid min path|2|
+|12|Count divisors|2|
+|13|House rob|2|
+|14|Coin change|2|
+|15|XOR loner|2|
+|16|Connect ropes repeat|2|
+|17|Kadane all negative|2|
+|18|Topological sort|0|
+|19|Dijkstra|2|
+|20|Greedy meetings|2|
+|21|DFS count groups|0|
+|22|K-th largest heap|2|
+|23|String reverse and palindrome|0|
+|24|Grid with blocked cell|0|
+|25|Meeting rooms|2|
+|26|Unbounded knapsack|0|
+|27|B negations|0|
+|28|Brackets|2|
+|29|Mirror tree|2|
+|30|Path in directed graph|2|
+
+## Section A, Q12 to Q30 (29 Dec): 10 clean, 2 with help, 7 missed
+
+|Q|Folder|Topic|Score|
+|---|---|---|---|
+|12|6|Grid DP: min path sum|1|
+|13|6|Rob line|2|
+|14|6|Coin change|2|
+|15|5|Tree height counts nodes|0|
+|16|6|BFS counts roads|2|
+|17|1|Prefix sum with leading zero|0|
+|18|1|Prefix sum again|2|
+|19|6|Stairs with jumps 1 and 3|1|
+|20|6|Min squares|2|
+|21|6|Connect ropes cost|0|
+|22|6|0-1 knapsack line|0|
+|23|6|Knapsack: pick items|2|
+|24|4|Next greater element|2|
+|25|1|Sliding window, at most k zeros|2|
+|26|5|Count divisors|0|
+|27|6|Topological sort|2|
+|28|6|Dijkstra|2|
+|29|6|Union-find groups|0|
+|30|6|Connect ropes repeat|0|
+
+Round 1 total (Q1 to Q30): 18 clean, 2 with help, 10 missed. Coverage: folder 6: 17, folder 1: 6, folder 5: 3, folder 4: 3, folder 3: 1, folder 2: 0. Not asked this round: matrices, strings; greedy, DFS groups, running median. Side points to quiz: log n vs square root n limits (square root runs out near 10^14 in Python), sieve needs a box per number, prefix sum with and without leading zero.
+
+## Section B, writes (30 Dec, B1 to B11): 3 clean, 4 partly, 4 missed or shown
+
+|Q|Topic|Score|Fix to remember|
+|---|---|---|---|
+|1|Stairs|1|count ways: dp[i] += dp[i-way]|
+|2|House rob|1|range(2, len); dp[i-2]; dp[-1]|
+|3|Coin change|2||
+|4|Min squares|2||
+|5|Grid min path|2||
+|6|0-1 knapsack|1|box = room; items outside; room backwards|
+|7|Connect ropes|1|while len(ropes) > 1|
+|8|K largest|0|negate in a list; pop k times|
+|9|BFS|0|pop, neighbours, new?, mark, append|
+|10|Dijkstra|0|shown|
+|11|Topological sort|0|shown|
+
+## Section B, writes (29 Dec, B1 to B8): 1 clean, 7 partly
+
+|Q|Topic|Score|Fix to remember|
+|---|---|---|---|
+|1|Stairs|1|dp[0] = 1; add dp[i-j]|
+|2|House rob|1|set dp[1]; range(2, len); return dp[-1]|
+|3|Coin change|1|inf, dp[0] = 0, min, return -1|
+|4|Min squares|1|j += 1 inside while|
+|5|Grid DP|2|clean, written in place|
+|6|0-1 knapsack (first time writing)|1|items outside; room backwards; + val[i]|
+|7|Connect ropes|1|heapify returns None; len(ropes) > 1; push a + b|
+|8|K largest with negation|1|h = []; range(k)|
+
+29 Dec counts up to B8; B9 (BFS) was presented when I stopped, so it is not counted. Next round restarts at B1. Not written yet: B9 BFS, B10 Dijkstra, B11 topological sort, B12 union-find, B13 tree height, B14 count divisors, B15 next greater, B16 brackets, B17 frequency dictionary, B18 prefix sum, B19 sliding window, B20 Kadane.
 
 ## Section A, book round (28 Dec)
 
@@ -25,17 +131,11 @@ Reached: Section A, 11 of 30 (cap lowered from 50 on 28 Dec; 8 correct). Section
 |1|BFS fewest roads on a dictionary graph|1|right idea; loop g[u], not the place number|
 |cousin|Dijkstra with heapq (seen, then typed roughly)|not scored|heappop(h); for v, w in g[u]|
 
-Tomorrow: rewrite BFS and Dijkstra blind.
-
-## Next plan (his proposal, 28 Dec)
-
-- Today after an hour's break: Section B, small writes from all folders, as far as capacity allows.
-- Slot 3: folder 6 only, easy and easy-medium.
-- Tue 29 Dec: same pattern, one or two more in each section.
+## Section counts
 
 |Section|Items in it|Cap|
 |---|---|---|
-|A|28|30|
+|A|0|30|
 |B|0|20|
 |C|0|10|
 
@@ -98,32 +198,37 @@ Rule: everything discussed in a sitting, side points included, becomes a quiz it
 
 ## Weak (teach or ask these early; add a one-line hook to new ones)
 
+- Stairs jumps (0, 30 Dec): add the box each jump size back
+- Topological sort by hand (0, 30 Dec): join the queue only at waiting count 0
+- Union-find (1 with help, 30 Dec): same boss, do nothing
+- DFS groups (0, 30 Dec): a lonely node is a group
+- Palindrome with slicing (0, 30 Dec): s[::-1] == s
+- Grid with blocked cell (0, 30 Dec): a wall gives zero ways
+- Unbounded knapsack (0, 30 Dec): forwards reuses; check total weight fits
+- B negations (0, 30 Dec): flip the smallest, exactly B times
+- Recheck later (clean on 30 Dec, missed before): tree height, prefix sum, connect ropes, 0-1 knapsack, count divisors
 - BFS write (1, 28 Dec): pop, neighbours, new?, mark, append
 - Graph dictionary: key = where you stand, value = places one road away
-- BFS counts roads, not places (0, 28 Dec): a ripple; count the rings, not the dots
-- Tree height (0, 28 Dec): me (1) plus my taller child
-- Prefix range (0, 28 Dec): right end steps one ahead, left end stays put
-- Rob line (0, 26 Dec): dp[i] = max(dp[i-1], dp[i-2] + house[i])
-- Stairs 1/2/3 (1/2, 25 Dec): jump sizes go in an inner loop; ways[i] += ways[i-jump]; ways[0] = 1
 - Min squares (1/2, 25 Dec): [0]*(n+1); fewest means min(..., back + 1)
-- Coin change (1/2, 25 Dec): fill with inf, dp[0] = 0, still inf means return -1
-- Grid with blocked cells
-- Heap calls: connect ropes, B negations, K-th largest, Meeting Rooms II
 - Path in directed graph
 - Range end is excluded (use n+1)
-- Divisors with < vs <= (print the count, not i)
 - Kadane starts at A[0]
-- Sum l..r = pre[r+1] - pre[l]
-- At most K zeros: shrink while zeros > K
 - Interval merge: append the last block
 - Inversions: inv += len(L) - i
 - Sort key (x % 10, x): remainder decides first
+- Heap calls: B negations, K-th largest, Meeting Rooms II
 
 ## Strong (clean 2 in a later session)
 
 - Frequency dictionary (26 and 28 Dec)
 - Heap basics (26 and 28 Dec)
 - Bracket matching with a stack (26 and 28 Dec)
+- Rob line (28 and 29 Dec)
+- Coin change (28 and 29 Dec)
+- Next greater, monotonic stack (28 and 29 Dec)
+- Variable window, at most k zeros (28 and 29 Dec)
+- Dijkstra cheapest route (29 Dec)
+- BFS counts roads, not places (29 Dec; BFS write still weak)
 
 ## Problems asked in C (name, score, date)
 
@@ -154,3 +259,8 @@ On 1 Jan: copy the Weak items into the archived DSA stats.
 - 26 Dec: started the 50-question book round; Q1 (find the error, running maximum) correct, Q2 (prefix sums) not answered. Stopped to start fresh.
 - 28 Dec: Section A book round, 8 of 11 correct. Stopped by choice to avoid burnout.
 - 28 Dec, later: Section B started (B1 done, B2 asked). Stopped by choice.
+- 29 Dec: Section A Q12 to Q30, round 1 complete. Felt like giving up around Q23-24 and finished anyway.
+- 29 Dec, later: Section B B1 to B8. Stopped tired when B9 (BFS) was presented.
+- 30 Dec: set Section A rules (30 daily; from 31 Dec mix follows performance and level moves by score).
+- 30 Dec, sitting 1: Section A 30 of 30, 22 right.
+- 30 Dec, sitting 2: Section B B1 to B11. Stopped, tired.
