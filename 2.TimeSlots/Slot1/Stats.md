@@ -1,20 +1,76 @@
 # Slot 1 Stats: folder 6
 
-Reached: 30 Dec Section A done (22 of 30). Section B reached B11. Next: A (30, all folder 6 while C is 0), then B from B1. C, 0 of 10. The tables below are history and the weak list.
+Reached: 31 Dec A (30), B (20) and the 8 unwritten topics all done. Next: 1 Jan, new fill-in Section A, then B and C. Long C problems, 0 of 10. The tables below are history and the weak list.
 
-## Plan
+## Plan (31 Dec, latest; if Prompt.md and Stats.md clash, follow Stats.md)
 
-- Section A: 30 every day in one sitting. 30 Dec keeps the old mix (21 from folder 6, 9 from the rest).
-- A mix by C problems done: 0 = all folder 6; 1 to 4 = half folder 6, half other; 5 or more = fully mixed. After all 10 C, B = fully mixed with its level moving by score like A; C stays folder 6 and gets harder.
-- Section B: from B1 (stairs), in order, up to 20 writes if stamina allows. Folder mix as below.
+- Folder 6 only till 2 Jan. No mixing.
+- 31 Dec: C = the 8 topics from A not yet written in B.
+- 1 Jan onwards: A = 30 fill in the blank, no options. Three levels only, no easy: medium 2 key lines, medium-hard 3 or 4, hard the core loop. Start A at medium. Level per topic from what I could write in B or C. B and C stay blank page.
+- Gears are for Section A only (after a full set; only clean answers count): above 70% (23+ of 30) = one level up; below 50% (14 or fewer) = one down; 15 to 22 = same. Medium is the floor, hard the top. An unfinished set does not move the gear.
+- 2 Jan: final study day, same pattern. 3 Jan rest. 4 Jan folder 6 exam. Folder 5 exam 10 Jan.
+
+## Fri 1 Jan set
+
+- A (30, fill in the blank): 10 medium, 10 medium-hard, 10 hard.
+- B (20, writes): 10 easy-medium, 10 medium.
+- C (10, writes): 10 medium-hard. Weakest groups first.
+
+|Folder 6 group|A|B|C|
+|---|---|---|---|
+|Heaps and greedy|6|4|2|
+|DP 1D|4|3|1|
+|DP 2D|3|2|1|
+|Knapsack|4|3|1|
+|BFS and DFS|4|3|1|
+|Dijkstra|2|1|1|
+|Topological sort|2|1|1|
+|Union-find and MST|2|1|1|
+|Interview and lab problems|3|2|1|
 
 ## Section A level
 
-Current: easy-medium (first change possible after the 31 Dec set).
+Current: medium (new fill-in Section A; the table below is the old multiple choice format).
 
 |Date|Right of 30|Level of that set|Next level|
 |---|---|---|---|
 |30 Dec|22 (old mix)|easy-medium|easy-medium|
+|31 Dec|21 (all folder 6)|easy-medium|easy-medium|
+
+## Section A (31 Dec, all folder 6): 21 clean, 6 with help, 3 missed
+
+|Q|Topic|Score|
+|---|---|---|
+|1|Heap: negate for largest|2|
+|2|K-th largest heap|2|
+|3|Greedy meetings|2|
+|4|Connect ropes|2|
+|5|B negations|2|
+|6|Running median (new)|0|
+|7|Assign mice to holes|2|
+|8|Stairs jumps 1 and 3|2|
+|9|House rob line|2|
+|10|Min squares|1|
+|11|Max product subarray (new)|1|
+|12|Grid with wall|2|
+|13|Min path sum|2|
+|14|Triangle min path|2|
+|15|0-1 knapsack|2|
+|16|Unbounded knapsack|0|
+|17|Coin sum: count ways|0|
+|18|Fractional knapsack (new)|1|
+|19|BFS distance|2|
+|20|BFS key line|2|
+|21|DFS count groups|2|
+|22|Number of islands|2|
+|23|Dijkstra|2|
+|24|Dijkstra key line|2|
+|25|Topological sort by hand|1|
+|26|Topological sort key line|2|
+|27|Union-find|1|
+|28|MST (Minimum Spanning Tree)|2|
+|29|Stocks II|2|
+|30|Jump Game 2|1|
 
 ## Section A (30 Dec): 22 clean, 1 with help, 7 missed
 
@@ -76,6 +132,44 @@ Current: easy-medium (first change possible after the 31 Dec set).
 |30|6|Connect ropes repeat|0|
 
 Round 1 total (Q1 to Q30): 18 clean, 2 with help, 10 missed. Coverage: folder 6: 17, folder 1: 6, folder 5: 3, folder 4: 3, folder 3: 1, folder 2: 0. Not asked this round: matrices, strings; greedy, DFS groups, running median. Side points to quiz: log n vs square root n limits (square root runs out near 10^14 in Python), sieve needs a box per number, prefix sum with and without leading zero.
+
+## Section C (31 Dec): 8 topics not written in B, with skeletons: 0 clean, 6 partly, 2 missed
+
+|Q|Topic|Score|Fix to remember|
+|---|---|---|---|
+|1|Last stone (two largest)|1|while; -heappop(h); return -h[0]|
+|2|Assign mice to holes|1|max of abs difference|
+|3|Triangle path|1|min(dp[j], dp[j+1]); return dp[0]|
+|4|Fractional knapsack|1|take = min(w, W)|
+|5|Jump Game 2|0|far = max(far, i + A[i]); at end, end = far|
+|6|Max product subarray|1|keep max and min|
+|7|MST|0|sorted(roads); total += cost|
+|8|Running median|1|median is -low[0]|
+
+## Section B, writes (31 Dec, B1 to B20, full set): 4 clean, 12 partly, 4 missed
+
+|Q|Topic|Score|Fix to remember|
+|---|---|---|---|
+|1|Stairs|2|range end is excluded; check i - j >= 0|
+|2|House rob|2||
+|3|Coin change|1|return -1 if still inf|
+|4|Min squares|1|j += 1 inside while; return outside for|
+|5|Grid min path|2||
+|6|0-1 knapsack|0|items outside; box = room; max, not +=|
+|7|Connect ropes|2||
+|8|K largest|1|-heappop(h); append needs heapify|
+|9|BFS|1|dist = {start: 0}; return dist|
+|10|Dijkstra|0|heap; d + w; compare dist[v]|
+|11|Topological sort|1|+= 1 to count, -= 1 to finish|
+|12|Union-find (skeleton)|1|climb until you are your own boss|
+|13|Unbounded knapsack|0|B6 with the room loop forwards|
+|14|Coin sum ways|1|dp[i - coin]; start at coin|
+|15|Meeting rooms greedy|1|key=; s >= end; end = e|
+|16|DFS count groups|1|seen outside; mark; loop g[n]|
+|17|Grid paths with walls|1|range(m), range(n); start box = 1|
+|18|Stocks II|1|only climbs; +=|
+|19|B negations|0|heapify; pop, flip, push; sum|
+|20|Number of islands|1|call sink(r, c)|
 
 ## Section B, writes (30 Dec, B1 to B11): 3 clean, 4 partly, 4 missed or shown
 
@@ -198,16 +292,19 @@ Rule: everything discussed in a sitting, side points included, becomes a quiz it
 
 ## Weak (teach or ask these early; add a one-line hook to new ones)
 
-- Stairs jumps (0, 30 Dec): add the box each jump size back
-- Topological sort by hand (0, 30 Dec): join the queue only at waiting count 0
-- Union-find (1 with help, 30 Dec): same boss, do nothing
-- DFS groups (0, 30 Dec): a lonely node is a group
+- Writes scored 0 on 31 Dec: 0-1 knapsack, Dijkstra, unbounded knapsack, B negations, Jump Game 2, MST
+- Running median (0, 31 Dec): the median lives on top of low
+- Unbounded knapsack (0, 30 and 31 Dec): forwards reuses; check total weight fits
+- Coin sum ways (0, 31 Dec): coins outside = combinations; amount outside = stairs
+- Union-find (1, 30 and 31 Dec): same boss, do nothing
+- Topological sort by hand (1, 31 Dec): pop, reduce followers, add whoever hits 0
+- Min squares (1, 31 Dec): smallest earlier box + 1
+- Max product subarray (1, 31 Dec): even negatives, take all (no zeros)
+- Fractional knapsack (1, 31 Dec): cost pick low, value pick high
+- Jump Game 2 (1, 31 Dec): scan the whole reach, then jump
 - Palindrome with slicing (0, 30 Dec): s[::-1] == s
-- Grid with blocked cell (0, 30 Dec): a wall gives zero ways
-- Unbounded knapsack (0, 30 Dec): forwards reuses; check total weight fits
-- B negations (0, 30 Dec): flip the smallest, exactly B times
 - Recheck later (clean on 30 Dec, missed before): tree height, prefix sum, connect ropes, 0-1 knapsack, count divisors
-- BFS write (1, 28 Dec): pop, neighbours, new?, mark, append
+- BFS write (1, 31 Dec): loop is right now; dist = {start: 0}, return dist
 - Graph dictionary: key = where you stand, value = places one road away
 - Min squares (1/2, 25 Dec): [0]*(n+1); fewest means min(..., back + 1)
 - Path in directed graph
@@ -220,6 +317,11 @@ Rule: everything discussed in a sitting, side points included, becomes a quiz it
 
 ## Strong (clean 2 in a later session)
 
+- Stairs jumps (31 Dec)
+- Grid with a wall (31 Dec)
+- DFS count groups (31 Dec)
+- B negations (31 Dec)
+- Connect ropes, 0-1 knapsack (31 Dec, multiple choice; writes still to practise)
 - Frequency dictionary (26 and 28 Dec)
 - Heap basics (26 and 28 Dec)
 - Bracket matching with a stack (26 and 28 Dec)
@@ -264,3 +366,6 @@ On 1 Jan: copy the Weak items into the archived DSA stats.
 - 30 Dec: set Section A rules (30 daily; from 31 Dec mix follows performance and level moves by score).
 - 30 Dec, sitting 1: Section A 30 of 30, 22 right.
 - 30 Dec, sitting 2: Section B B1 to B11. Stopped, tired.
+- 31 Dec, sitting 1: Section A 30 of 30, all folder 6, 21 clean. Milestone: every folder 6 topic covered in one sitting.
+- 31 Dec, sitting 2: Section B B1 to B20, first full set. 4 clean. Stamina ran out at the end.
+- 31 Dec, sitting 3: the 8 unwritten topics. Finished all of them while very tired.

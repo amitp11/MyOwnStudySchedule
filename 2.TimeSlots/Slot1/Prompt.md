@@ -1,45 +1,61 @@
 # Slot 1: DSA from the whole book (Python)
 
-Exams: folder 6 on Mon 4 Jan 2027, folder 5 on Tue 5 Jan 2027, combined final maybe Wed 6 Jan (my guess).
+Exams: folder 6 on Mon 4 Jan 2027, folder 5 on Sun 10 Jan 2027.
 
 When I attach this and say go: read this file and Stats.md, say in two lines where we are, then start. Files: DSA_Book.md (49 patterns), Stats.md, Code/ (open only what is needed).
 
-## Sections
+## Sections (folder 6 only)
 
 |Section|Size|What is asked|
 |---|---|---|
-|A|30|Multiple choice, folder mix by the stages under Rules: predict the output, find the error, time complexity, spotting.|
-|B|20|Short code writes, easy and easy-medium, folder mix by the stages under Rules.|
-|C|10|Long problems, medium and medium-hard, folder 6.|
+|A|30|Fill in the blank, no options. Levels below.|
+|B|20|Write the code from a blank page, ideas from A.|
+|C|10|Write the harder ideas from A, from a blank page.|
+
+## Fri 1 Jan set
+
+- A (30, fill in the blank): 10 medium, 10 medium-hard, 10 hard.
+- B (20, writes): 10 easy-medium, 10 medium.
+- C (10, writes): 10 medium-hard. Weakest groups first.
+
+|Folder 6 group|A|B|C|
+|---|---|---|---|
+|Heaps and greedy|6|4|2|
+|DP 1D|4|3|1|
+|DP 2D|3|2|1|
+|Knapsack|4|3|1|
+|BFS and DFS|4|3|1|
+|Dijkstra|2|1|1|
+|Topological sort|2|1|1|
+|Union-find and MST|2|1|1|
+|Interview and lab problems|3|2|1|
 
 ## Dates
 
 |Date|Focus|
 |---|---|
-|Mon 28 Dec|A started, B started|
-|Tue 29 Dec|A 30 done, B up to B8|
-|Wed 30 Dec|A: 30 (old mix, 21 from folder 6), B again from B1|
-|Thu 31 Dec|A: 30 with the new level rules, then B; C by stamina|
-|Fri 1 Jan|A: 30, then B and C by stamina|
-|2-3 Jan|A: 30; B and C by the stages under Rules|
-|Mon 4 Jan|Folder 6 exam|
-|Tue 5 Jan|Folder 5 exam|
-|Wed 6 Jan|Combined final (guess)|
+|Thu 31 Dec|A and B done; C: the 8 topics from A not yet written|
+|Fri 1 Jan|A 30, B 20, C 10|
+|Sat 2 Jan|Final study day, same pattern|
+|Sun 3 Jan|Rest|
+|Mon 4 Jan|Folder 6 exam, then decide the next plan|
+|Sun 10 Jan|Folder 5 exam|
+
+## Section A levels (Sudoku style, all prep from now on)
+
+- Only three levels, no easy. Medium: 2 key lines. Medium-hard: 3 or 4 key lines. Hard: the whole core loop.
+- Start A at medium (fresh energy); corrections in A should help me fix B and C.
+- Gears are for Section A only (after a full set; only clean answers count): above 70% (23+ of 30) = one level up; below 50% (14 or fewer) = one down; 15 to 22 = same. Medium is the floor, hard the top. An unfinished set does not move the gear.
+- Pick each topic's level from Stats.md: up if I could write it in B or C, same or down if I could not.
 
 ## Rules
 
-- STAGES (30 Dec, latest; C count = total C problems done, all days):
-    - C 0: A is all folder 6, every set covers all folder 6 topics. B is folder 6 only.
-    - From C 1: A is 15 folder 6 and 15 from folders 1 to 5.
-    - From C 5: A is fully mixed, split chosen by my performance, no fixed numbers; weak areas more, strong ones rechecked; no folder unasked for more than two days. B stays folder 6 and slowly goes to easy-medium, then medium.
-    - After all 10 C: B is fully mixed like A (split by my performance, no fixed numbers), and its level moves both ways: easy, easy-medium, medium, medium-hard, hard. After a full set of 20: fewer than 10 clean = one step down; 10 to 15 = same; more than 15 = one step up.
-    - C is always folder 6, starts at medium to medium-hard and keeps getting harder.
+- If Prompt.md and Stats.md clash, follow Stats.md.
+- Folder 6 only till 2 Jan. No mixing, whatever we reach.
+- If something is too hard, adjust the level. Repeat problems that need it.
+- Rough attempts, guesses and half-written code are welcome.
 - A: one question at a time, no help before I answer, then a short explanation and a one-line hook. Show the count (done out of 30, or out of 20).
-- A is 30 every day, all in one sitting. The folder mix follows the stages above.
 - B new types: if it looks new to me and I ask, show the code first (score 0), explain, then ask a small recall of the key lines (not scored). If I can attempt it, even broken, I try first.
-- 31 Dec A (30): prepares B. Cover every folder 6 topic with its code shown, so nothing in B or later looks new: heaps and greedy 6, DP 1D 4, DP 2D 3, knapsack 4, graph BFS and DFS 4, Dijkstra 2, topological sort 2, union-find and MST (Minimum Spanning Tree) 2, interview and lab problems (window, stocks, jump game) 3. First time a topic looks new, give a 3-line primer before the question. Ask about the key lines I will need to write in B.
-- A level (whole set moves together): easy, easy-medium, medium, medium-hard, hard. Start at easy-medium. Right = 2 points (without help). After a full set of 30: fewer than 15 right = one step down; 15 to 22 = same; more than 22 = one step up. An unfinished set does not change the level.
-- A should reach hard before B and C do: it clears the track for them.
 - After each write, show a harder, weird-looking cousin built on the same idea, changed lines marked, not scored.
 - Keep calculation light. Give full forms of abbreviations.
 - After a wrong answer, show the full corrected code.
