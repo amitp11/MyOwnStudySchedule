@@ -11,10 +11,17 @@
             "id": "f0af7e4b4680def8",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Slot1/Stats.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Stats"
             }
           }
         ]
@@ -186,8 +193,13 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "cebdcbcedbaaf235",
+  "active": "f0af7e4b4680def8",
   "lastOpenFiles": [
+    "Slot1/Prompt.md",
+    "Slot1/Stats.md",
+    "Slot1/Quiz List.md",
+    "Slot1/DSA_Book.md",
+    "Slot1/Mental Map.md",
     "Slot3/Subjects/Project/Submit Viva Quez.md",
     "Slot3/Subjects/Project/Project Submission QA.md",
     "Slot3/Subjects/Project/Minor Project  Seminar evaluation Guidelines.pdf",
@@ -219,11 +231,6 @@
     "Slot1/Code/6.DP_Heaps_Graphs/6.2.Lab_on_Interview_Prob.md",
     "Slot1/Code/6.DP_Heaps_Graphs/6.1.3.Lab_on_Heap.md",
     "Slot1/Code/6.DP_Heaps_Graphs/6.1.2.HeapSort_&_Greedy.md",
-    "Slot1/Code/6.DP_Heaps_Graphs/6.1.1.Intro.md",
-    "Slot1/Code/2.Intro_To_Problem_Solving2/2.5.Lab_on_2D_Metrics.md",
-    "Slot1/Code/2.Intro_To_Problem_Solving2/2.4.Strings.md",
-    "Slot1/Code/2.Intro_To_Problem_Solving2/2.3.Matrics.md",
-    "Slot1/Code/2.Intro_To_Problem_Solving2/2.1.Memory_Mgmt.md",
     "Pasted image 20261228152945.png",
     "3.Microservices/3.1.Springboot-Gfgs/Notebook-Photos/Notebook-Photo-26.jpg",
     "3.Microservices/3.1.Springboot-Gfgs/Notebook-Photos/Notebook-Photo-27.jpg",
